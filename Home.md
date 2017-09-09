@@ -1,5 +1,4 @@
-Welcome to the cheslie-player wiki!
------------------------------------
+### Welcome to the cheslie-player wiki!
 
 The cheslie-player wiki is the companion wiki to the workshop [Lag din egen sjakkcomputer og revolusjoner verden!](https://2017.javazone.no/program/c2420bfe5e6e41c4b77509e7d08e6a46)
 
