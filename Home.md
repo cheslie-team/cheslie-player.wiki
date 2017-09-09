@@ -5,7 +5,7 @@ The cheslie-player wiki is the companion wiki to the workshop [Lag din egen sjak
 What is this workshop all about?
 --------------------------------
 
-The goal of the workshop is to teach you a couple of [Good Old-Fashioned Artificial Intelligence](https://en.wikipedia.org/wiki/Symbolic_artificial_intelligence) concepts related to chess AI programming, and have you using them to make your own chess AI. You'll spend most of the workshop building your AI, using the workshop material as a starting point, and competing in a [informal tournament]() at the end of the workshop.
+The goal of the workshop is to teach you a couple of [Good Old-Fashioned Artificial Intelligence](https://en.wikipedia.org/wiki/Symbolic_artificial_intelligence) concepts related to chess AI programming, and have you using them to make your own chess AI. You'll spend most of the workshop building your AI, using the workshop material as a starting point, and competing in a [informal tournament](https://github.com/cheslie-team/cheslie-player/wiki/Informal-tournament) at the end of the workshop.
 
 What should I do now?
 ---------------------
@@ -18,17 +18,17 @@ Local installation is the most flexible option, and you'll get the benefit of us
 
 ### Getting started tutorial
 
-When you have the workshop material installed, you can head over to the [Getting started tutorial](). This will show you how to build a simple chess AI, capable of making random moves.
+When you have the workshop material installed, you can head over to the [Getting started tutorial](https://github.com/cheslie-team/cheslie-player/wiki/Getting-started). This will show you how to build a simple chess AI, capable of making random moves.
 
 ### Sample players tutorial
 
-You can use the [sample players]() to enhance your chess AI. There are four sample players demonstrating different concepts introduced in the presentation at the start of the workshop. You can use the sample players directly in your own AI, or as an inspiration.
+You can use the [sample players](https://github.com/cheslie-team/cheslie-player/wiki/How-to-use-the-sample-players) to enhance your chess AI. There are four sample players demonstrating different concepts introduced in the presentation at the start of the workshop. You can use the sample players directly in your own AI, or as an inspiration.
 
 ### Documentation
 
-The library support for handling the chessboard, calculating legal moves and other interesting information can be found [here]().
+The library support for handling the chessboard, calculating legal moves and other interesting information can be found [here](https://github.com/cheslie-team/cheslie-player/wiki/The-Chessboard-API).
 
-The workshop includes implementation of minmax search, iterative deepening search with minmax score calculation and endgame tablebase lookup. Have a look at the documentation [here]().
+The workshop includes implementation of minmax search, iterative deepening search with minmax score calculation and endgame tablebase lookup. Have a look at the documentation [here](https://github.com/cheslie-team/cheslie-player/wiki/The-Search-and-Endgame-lookup-API).
 
 The chessboard is 
 
