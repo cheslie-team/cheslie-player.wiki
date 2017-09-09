@@ -1,3 +1,5 @@
+_Aller først: Introduksjon av kursholdere og agenda_
+
 Intelligente Agenter, hva er det?
 ---------------------------------
 En kort introduksjon til intelligente agenter og de fem hovedtypene:
