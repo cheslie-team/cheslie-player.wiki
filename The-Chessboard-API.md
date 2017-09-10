@@ -1,12 +1,11 @@
-### Todo
-
-Chess.js and extentions
------------------------
-
-It is reccomended to use [chess.js](https://github.com/jhlywa/chess.js) to get available moves and to support position evaluation.
+Chess.js
+--------
+It is recommended to use [chess.js](https://github.com/jhlywa/chess.js) to get available moves and to support position evaluation.
 Have a look at the chess.js readme for more information about what chess.js can do.
 
-In addition some extentions are prepared as part of cheslie-player:
+Chess.js extensions
+-------------------
+Some extensions to chess.js are prepared as part of cheslie-player:
 
 __.pieces([optional: color])__
 
@@ -14,18 +13,18 @@ Get all pieces on the current board. Accepts an optional color-argument, that ca
 
 __.number_of_pieces([optional: color])__
 
-Get the number of pieces on the board. As for `.pieces()` an otional color argument is accepted.
+Get the number of pieces on the board. As for `.pieces()` an optional color argument is accepted.
 
 
-`/modules/chess-extended.js` contains all the extentions.
+`/modules/chess-extended.js` contains all the extensions.
 
 
-__.moves_informaton()__
+__.moves_information()__
 
 Get all available moves and information of what kind of move this is. Internally `.moves_information()` uses `.moves({ verbose: true })`, so se the chess.js documentation for more information as well.
 
 ```
-.moves_informaton()
+.moves_information()
 chess.moves({ verbose: true });
 // -> [{ color: 'w', from: 'a2', to: 'a3',
 //       flags: 'n', piece: 'p', san 'a3'
