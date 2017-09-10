@@ -115,4 +115,6 @@ Also try out the commans `npm test`. This will run some very simple tests checki
 
 Where to go from here
 ---------------------
-Something about visiting the page on sample players.
+You can head over to [How to use the sample players](https://github.com/cheslie-team/cheslie-player/wiki/How-to-use-the-sample-players) and start enhancing your AI with functionality from the sample players.
+
+Alternatively you could check out the page on [The Chessboard API](https://github.com/cheslie-team/cheslie-player/wiki/The-Chessboard-API) to learn more about Chess.js, the special extensions to Chess.js in cheslie-player and get some ideas to other interesting information you can harvest to make your AI the best.
