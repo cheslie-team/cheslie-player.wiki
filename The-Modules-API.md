@@ -38,7 +38,7 @@ deepening.move(board, depth, score, span);
 ### .endgame(board)
 Find the best move by performing a lookup in a endgame tablebase containing the best moves for all positions with five or fewer pieces. The actual tablebase is located on [cheslie-endgame.azurewebsites.net](https://cheslie-endgame.azurewebsites.net/). If the lookup fails, a random legal move is returned.
 
-.minmax accepts one argument:
+.endgame accepts one argument:
 * `board` is a FEN string representing the current position.
 
 ```javascript
