@@ -56,15 +56,15 @@ SamplePlayers.RndJesus
 var RndJesus = require('./sample-players/rnd-jesus.js');
 ```
 
-### Mimaxer
-Mimaxer makes moves by using the [minmax algorithm](https://en.wikipedia.org/wiki/Minimax).
+### Minmaxer
+Minmaxer makes moves by using the [minmax algorithm](https://en.wikipedia.org/wiki/Minimax).
 
 ```javascript
 // JSFiddle
-SamplePlayers.Mimaxer
+SamplePlayers.Minmaxer
 
 // node
-var Mimaxer = require('./sample-players/minmaxer.js');
+var Minmaxer = require('./sample-players/minmaxer.js');
 ```
 
 ### Decender
