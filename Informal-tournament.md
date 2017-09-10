@@ -2,7 +2,7 @@ _At the end of the workshop we invite everybody to join our chess AI tournament.
 
 Rules of the tournament
 -----------------------
-1) Games will be played in a cup format. Although not the fairest in a chess tournament context, it's a lot quicker, and a bit more accessible and exiting than a round-robin style tournament.
+1) Games will be played in a cup format. Who's starting with black of white pieces will be drawn. Although not the fairest in a chess tournament context, it's a lot quicker, and a bit more accessible and exiting than a round-robin style tournament.
 
 2) Games have an upper limit of 50 moves before a winner is decided.
 
