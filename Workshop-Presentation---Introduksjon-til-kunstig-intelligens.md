@@ -1,25 +1,38 @@
-_Aller først: Introduksjon av kursholdere og agenda_
+Hvem er vi og agenda (2-3 min)
+------------------------------
+* Hvem er Teodor og Simen?
+* Agenda: 15-20 min presentasjon, 1,5 time utvikling 10-15 min turnering.
 
-Intelligente Agenter, hva er det?
+Intelligente Agenter, hva er det? (0 min?)
+------------------------------------------
+* Hva er en intelligent agent
+* Kort beskrivelse: Enkel refleksiv, modellbasert, måldrevet, nyttebasert og læringsdrevet.
+
+En sjakkcomputers anatomi (5 min)
 ---------------------------------
-En kort introduksjon til intelligente agenter og de fem hovedtypene:
-enkel refleksiv, modellbasert, måldrevet, nyttebasert og læringsdrevet.
+### Hvilke deler finner man i en typisk sjakkcomputer?
+Noe som holder på brettet, noe som beregner et flytt. Vi konsentrer oss om det som gjør flytt.
 
-En sjakkcomputers anatomi
--------------------------
-Her vil man dekke representasjon av brett og brikker, valg av trekk og strategi, samt bruk av åpnings og sluttspill -databaser.
+### Hvordan gjøre et godt trekk
+  * Hvordan representere et sjakkspill som et beslutningstre.
+  * Vi regner ut på forhånd! Skalerer ikke, men funker som sluttspilldatabase.
+  * Tilsvarende finnes for åpningsdatabaser, men det er ikke med her.
+  * Man får da et stort tre, hvor man ikke kan se på hele treet av gangen, men må generere opp nuen muligheter ut i fra der man er nå.
 
-Heuristikk hele veien hjem
---------------------------
-Her vil det bli gitt en kort introduksjon til heuristiske metoder, og noen utvalgte algoritmer som er aktuelle for den praktiske delen av workshopen presenteres.
-
+Heuristikk hele veien hjem (10 min)
+-----------------------------------
 ### MinMax
-Her skal vi snakke litt om MinMax og vise hvordan dette brukes i koden.
+* Gå gjennom hvordan MinMax fungerer for et eksempel hvor man kan se på alle muligheter.
+* Nevn at det finnes en smart optimalisering som heter Alfa-Beta pruning.
+* Hva gjør vi hvis man ikke kan finne alle løsninger? Bruk Heuristikk!
 
 ### Iterative deepening
-Her skal vi snakke litt om iterative deepening som en måte å få opp hastigheten på MinMax.
+* Hva om det er for dyrt å kjøre MinMax på alle "barn"?
+* Evaluere og velge ut noen barn som man regner videre på.
 
-Kort om Konkurransen
---------------------
-* Ærlighet varer lengst
-* Må ikke skrive alt fra bunnen
+Kort om Konkurransen (2-3 min)
+------------------------------
+* Nevn de viktigste reglene.
+* Fortell når deadline (klokkeslett er for konkurransen)
+* Si noe om at det er uformelt om heder og ære og noe om gjenbruk an annen kode.
+* Fortell at regler og annen informasjon står her: https://github.com/cheslie-team/cheslie-player/wiki/Informal-tournament.
