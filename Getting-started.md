@@ -96,7 +96,7 @@ _At first glance it can look like some information is missing. What move is `'a3
 #### Picking a random move
 In order to finish our random move making AI, we just have to pick a random move and return it:
 
-```
+```javascript
 var Chess = require('./modules/chess-extended.js').Chess;
 
 exports.name = 'rnd-jesus';
