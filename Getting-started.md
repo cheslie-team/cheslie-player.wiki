@@ -1,4 +1,4 @@
-If you haven't already, visit the [cheslie-player readme](https://github.com/cheslie-team/cheslie-player) and install cheslie-player. Then come back here.
+_If you haven't already, visit the [cheslie-player readme](https://github.com/cheslie-team/cheslie-player) and install cheslie-player. Then come back here._
 
 Writing an AI that make random moves
 ------------------------------------
@@ -94,93 +94,25 @@ This is a list of all the moves white can make in [Standard Algebraic Notation (
 _At first glance it can look like some information is missing. What move is `'a3'`? Where is the move from and to, and what piece is moved? The reason is that when using SAN, only the coordinate of the square the piece is moved to is recorded, if it can be inferred what piece can move there. In our example the pawn on a2 is the only piece that can move to a3. In addition a single letter indicates if any other piece than a pawn makes the move. In our example Nf3 is a move the kNight (not to be confused with King) can make. In addition there is a lot of special notation and rules that makes this a consistent system for chess notation, but we'll skip the details. Just let chess.js handle it and you'll be fine_
 
 #### Picking a random move
-
-
-
-
-
-_If you have trouble installing the player, or just simply don't want to bother with local installation, check out the [cheslie-player JSFiddle](https://jsfiddle.net/63gkjk9j/4/)_
-
-In order to use cheslie-player, you'll need [node.js](https://nodejs.org/en/). [Git](https://git-scm.com/) is nice too.
-
-Simply clone the cheslie-player repo, and install the dependencies by running the commands below.
+In order to finish our random move making AI, we just have to pick a random move and return it:
 
 ```
-$> git clone https://github.com/cheslie-team/cheslie-player.git
-$> cd cheslie-player
-$> npm install
+var Chess = require('./modules/chess-extended.js').Chess;
+
+exports.name = 'rnd-jesus';
+
+exports.move = function (board) {
+	var chess = new Chess(board),
+		moves = chess.moves(),
+		move = moves[Math.floor(Math.random() * moves.length)];
+
+	return move;
+};
 ```
+Run the code with `npm run play`, and you should se your new AI play a game against another AI making random moves.
 
+Also try out the commans `npm test`. This will run some very simple tests checking that your AI makes legal chess moves. It's not as thorough as playing a full game against another AI, but it's a lot quicker for simple testing.
 
-Usage
------
-
-When you have installed cheslie-player, you'll probably want to write your own chess player.
-The repo is set up so that all engine writing can be done in the `ai.js` file. If you just cloned the repo, it'll contain a sample player, making random moves.
-
-__Testing your player__
-
-To run all unit tests use:
-
-    npm test
-
-
-You can test your chess player by runnin the command `npm run play` (or `npm run start-win`, if you're using windows). This will play a chess game where your player faces an opponent making random moves.
-All moves and positions are printed to the console as shown in the sample listing below.
-
-```
-$> npm run play
-
-> node scripts/play-random.js
-
-   +------------------------+
- 8 | ♜  ♞  ♝  ♛  ♚  ♝  ♞  ♜ |
- 7 | ♟  ♟  ♟  ♟  ♟  ♟  ♟  ♟ |
- 6 | .  .  .  .  .  .  .  . |
- 5 | .  .  .  .  .  .  .  . |
- 4 | .  .  .  .  .  .  .  . |
- 3 | .  .  .  .  .  .  ♙  . |
- 2 | ♙  ♙  ♙  ♙  ♙  ♙  .  ♙ |
- 1 | ♖  ♘  ♗  ♕  ♔  ♗  ♘  ♖ |
-   +------------------------+
-     a  ♝  c  d  e  f  g  h
-
- ♔ = White, ♚ = Black
-
-[A lot of frames is omitted here]
-
- ♔ = White, ♚ = Black
-   +------------------------+
- 8 | .  .  .  .  .  .  .  . |
- 7 | .  .  .  .  .  .  .  ♚ |
- 6 | .  .  .  .  .  .  .  . |
- 5 | .  .  .  .  .  ♝  .  ♔ |
- 4 | .  .  .  .  .  .  ♜  . |
- 3 | .  .  .  .  .  .  ♞  . |
- 2 | ♞  .  .  .  .  .  .  . |
- 1 | .  .  .  .  .  .  .  . |
-   +------------------------+
-     a  ♝  c  d  e  f  g  h
-
- ♔ = White, ♚ = Black
-Black won by checkmate
-$>
-```
-
-__Playing against other opponents__
-
-When you're confident that your player can beat any other ai out there, you can start the player and join the tournament server with the command `npm start`.
-This will connect the player to a game and the tournament server, and should produce an output similar to the listing below.
-
-```
-$> npm start
-
-> NODE_ENV=production node player.js
-
-Player Tørrfisk - 359 is connected to cheslie-tourney
-Player Tørrfisk - 359 is connected to cheslie-game
-
-
-```
-
-You can visit [cheslie-tourney.azurewebsites.net](http://cheslie-tourney.azurewebsites.net/) and to follow the tournament in progress.
+Where to go from here
+---------------------
+Something about visiting the page on sample players.
