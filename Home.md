@@ -2,10 +2,14 @@
 
 The cheslie-player wiki is the companion wiki to the workshop [Lag din egen sjakkcomputer og revolusjoner verden!](https://2017.javazone.no/program/c2420bfe5e6e41c4b77509e7d08e6a46)
 
+![Black King](https://cheslie-fiddle.azurewebsites.net/chessboardjs-0.3.0/img/chesspieces/wikipedia/bK.png)
+
 What is this workshop all about?
 --------------------------------
 
 The goal of the workshop is to teach you a couple of [Good Old-Fashioned Artificial Intelligence](https://en.wikipedia.org/wiki/Symbolic_artificial_intelligence) concepts related to chess AI programming, and have you using them to make your own chess AI. You'll spend most of the workshop building your AI, using the workshop material as a starting point, and competing in a [informal tournament](https://github.com/cheslie-team/cheslie-player/wiki/Informal-tournament) at the end of the workshop.
+
+![White Queen](https://cheslie-fiddle.azurewebsites.net/chessboardjs-0.3.0/img/chesspieces/wikipedia/wQ.png)
 
 What should I do now?
 ---------------------
@@ -38,5 +42,6 @@ Some external resources that might be useful when implementing your AI:
 * [Chess Programming Wiki](https://chessprogramming.wikispaces.com/)
 * [Minimax on wikipedia](https://en.wikipedia.org/wiki/Minimax)
 
+![White Pawn](https://cheslie-fiddle.azurewebsites.net/chessboardjs-0.3.0/img/chesspieces/wikipedia/wP.png)
 
 ### Good luck and have fun!
