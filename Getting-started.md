@@ -26,7 +26,7 @@ exports.move = function (board) {
     console.log(board);
 };
 ```
-Test it out by running the command `npm run play` or adding `runner.run(ai, 220);` at the bottom of the JSFiddle and pressing run.
+Test it out by running the command `npm start` or adding `runner.run(ai, 220);` at the bottom of the JSFiddle and pressing run.
 
 You should get an output similar to this:
 
@@ -109,9 +109,9 @@ exports.move = function (board) {
 	return move;
 };
 ```
-Run the code with `npm run play`, and you should se your new AI play a game against another AI making random moves.
+Run the code with `npm start`, and you should se your new AI play a game against another AI making random moves.
 
-Also try out the commans `npm test`. This will run some very simple tests checking that your AI makes legal chess moves. It's not as thorough as playing a full game against another AI, but it's a lot quicker for simple testing.
+Also try out the command `npm test`. This will run some very simple tests checking that your AI makes legal chess moves. It's not as thorough as playing a full game against another AI, but it's a lot quicker for simple testing.
 
 Where to go from here
 ---------------------
