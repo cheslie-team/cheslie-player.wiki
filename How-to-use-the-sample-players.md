@@ -27,6 +27,7 @@ var RndJesus = require('./sample-players/rnd-jesus.js');
     RndJesus.move(...);
 ```
 
+### How to use .move()
 RndJesus have a `.move()` function that works the same way as the `.move()` function in your ai, so it can siply be used by passing the board argument, and returning the result.
 
 ```javascript
