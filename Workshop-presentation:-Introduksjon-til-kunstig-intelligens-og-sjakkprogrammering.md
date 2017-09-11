@@ -1,3 +1,9 @@
+beslutningstre.png
+beslutningstre-endgame.png
+beslutningstre-iterative-deepening.png
+beslutningstre-minmax.png
+sjakk-og-verden.png
+
 Hvem er vi og agenda
 --------------------
 ### Hvem er Teodor og Simen?
