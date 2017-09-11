@@ -90,7 +90,7 @@ ai.move = function (board) {
       return Modules.deepening(board, depth, score, span);
 };
 ```
-[Iterative deepening eksempel](https://jsfiddle.net/vo5sc0r6/5/)
+[Iterative deepening eksempel](https://jsfiddle.net/vo5sc0r6/6/)
 
 Kort om Konkurransen
 --------------------
