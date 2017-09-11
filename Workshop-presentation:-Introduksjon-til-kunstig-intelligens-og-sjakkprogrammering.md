@@ -20,8 +20,8 @@ En sjakkcomputers anatomi
 ```javascript
 ai.move = function (board) {
   var chess = new Chess(board),
-  	moves = chess.moves(),
-    move = moves[Math.floor(Math.random() * moves.length)];
+      moves = chess.moves(),
+      move = moves[Math.floor(Math.random() * moves.length)];
 
   return move;
 };
@@ -37,13 +37,13 @@ ai.move = function (board) {
 
 ```javascript
 ai.move = function (board) {
-  var chess = new Chess(board);
-  
-  if(chess.numberOfPieces() <= 5) {
-  	return Modules.endgame(board);
-  } else {
-  	return SamplePlayers.RndJesus.move(board);
-  }
+    var chess = new Chess(board);
+
+    if(chess.numberOfPieces() <= 5) {
+        return Modules.endgame(board);
+    } else {
+        return SamplePlayers.RndJesus.move(board);
+    }
 };
 ```
 [Bruk endgame](https://jsfiddle.net/h39eg7wx/5/)
@@ -59,11 +59,11 @@ Heuristikk hele veien hjem
 
 ```javascript
 ai.move = function (board) {
-  var depth = 2,
-  	score = function (chess) { // chess is a chess.js instance
-      var playingAsColor = chess.turn(); // Is your player playing as white or black?
-      return chess.numberOfPieces(playingAsColor); // Return a number between Number.NEGATIVE_INFINITY and Number.POSITIVE_INFINITY
-    };
+    var depth = 2,
+        score = function (chess) { // chess is a chess.js instance
+            var playingAsColor = chess.turn(); // Is your player playing as white or black?
+            return chess.numberOfPieces(playingAsColor); // Return a number between Number.NEGATIVE_INFINITY and Number.POSITIVE_INFINITY
+        };
 
     return Modules.minmax(board, depth, score);
 };
@@ -78,14 +78,14 @@ ai.move = function (board) {
 
 ```javascript
 ai.move = function (board) {
-  var depth = 3,
-    score = function (chess) {
-      var playingAsColor = chess.turn();
-      return chess.numberOfPieces(playingAsColor);
-    },
-    span = 3; // How many promising moves will we examine?
+    var depth = 3,
+      score = function (chess) {
+          var playingAsColor = chess.turn();
+          return chess.numberOfPieces(playingAsColor);
+      },
+      span = 3; // How many promising moves will we examine?
 
-    return Modules.deepening(board, depth, score, span);
+      return Modules.deepening(board, depth, score, span);
 };
 ```
 [Iterative deepening eksempel](https://jsfiddle.net/vo5sc0r6/5/)
