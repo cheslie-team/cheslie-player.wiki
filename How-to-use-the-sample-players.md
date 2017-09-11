@@ -31,7 +31,8 @@ var RndJesus = require('./sample-players/rnd-jesus.js');
 RndJesus have a `.move()` function that works the same way as the `.move()` function in your ai, so it can siply be used by passing the board argument, and returning the result.
 
 ```javascript
-var Chess = require('./modules/chess-extended.js').Chess;
+var Chess = require('./modules/chess-extended.js').Chess,
+    RndJesus = require('./sample-players/rnd-jesus.js');
 
 exports.name = 'rnd-jesus';
 
