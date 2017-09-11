@@ -1,15 +1,16 @@
-Hvem er vi og agenda (2-3 min)
-------------------------------
-* Hvem er Teodor og Simen?
-* Agenda: 15-20 min presentasjon, 1,5 time utvikling 10-15 min turnering.
+Hvem er vi og agenda
+--------------------
+### Hvem er Teodor og Simen?
+* Teodor
+* Simen
 
-Intelligente Agenter, hva er det? (0 min?)
-------------------------------------------
-* Hva er en intelligent agent
-* Kort beskrivelse: Enkel refleksiv, modellbasert, måldrevet, nyttebasert og læringsdrevet.
+### Agenda
+* Kort presentasjon: Introduksjon til kunstig intelligens og sjakkprogrammering
+* Ca. 1.5 timer med programmering og spørsmål
+* Uformell turnering og kåring av vinner.
 
-En sjakkcomputers anatomi (5 min)
----------------------------------
+En sjakkcomputers anatomi
+-------------------------
 ### Hvilke deler finner man i en typisk sjakkcomputer?
 Noe som holder på brettet, noe som beregner et flytt. Vi konsentrer oss om det som gjør flytt.
 
