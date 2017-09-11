@@ -80,12 +80,12 @@ ai.move = function (board) {
 
 ```javascript
 ai.move = function (board) {
-    var depth = 3,
+    var depth = 2,
       score = function (chess) {
           var playingAsColor = chess.turn();
           return chess.numberOfPieces(playingAsColor);
       },
-      span = 3;
+      span = 1;
 
       return Modules.deepening(board, depth, score, span);
 };
