@@ -17,12 +17,48 @@ En sjakkcomputers anatomi
 
 ![sjakk-og-verden](https://raw.githubusercontent.com/wiki/cheslie-team/cheslie-player/img/sjakk-og-verden.png)
 
+```javascript
+var ai = {};
+
+ai.name = 'cheslie-move';
+
+ai.move = function (board) {
+  var chess = new Chess(board),
+  	moves = chess.moves(),
+    move = moves[Math.floor(Math.random() * moves.length)];
+
+  return move;
+};
+
+Runner.run(ai, 220);
+```
+[Gjør et trekk](https://jsfiddle.net/s4df5bpy/1/)
+
 ### Hvordan gjøre et godt trekk
   * Hvordan representere et sjakkspill som et beslutningstre
   * Vi regner ut på forhånd! Skalerer ikke, men funker som sluttspilldatabase
   * Man kan ikke se på hele treet på en gang
 
 ![beslutningstre-endgame](https://raw.githubusercontent.com/wiki/cheslie-team/cheslie-player/img/beslutningstre-endgame.png)
+
+```
+var ai = {};
+
+ai.name = 'cheslie-endgame';
+
+ai.move = function (board) {
+  var chess = new Chess(board);
+  
+  if(chess.numberOfPieces() <= 5) {
+  	return Modules.endgame(board);
+  } else {
+  	return SamplePlayers.RndJesus.move(board);
+  }
+};
+
+Runner.run(ai, 220);
+```
+[Bruk endgame](https://jsfiddle.net/h39eg7wx/5/)
 
 Heuristikk hele veien hjem
 --------------------------
