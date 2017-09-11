@@ -7,25 +7,25 @@ Hvem er vi og agenda
 ### Agenda
 * Kort presentasjon: Introduksjon til kunstig intelligens og sjakkprogrammering
 * Ca. 1.5 timer med programmering og spørsmål
-* Uformell turnering og kåring av vinner.
+* Uformell turnering og kåring av vinner
 
 En sjakkcomputers anatomi
 -------------------------
 ### Hvilke deler finner man i en typisk sjakkcomputer?
-Noe som holder på brettet, noe som beregner et flytt. Vi konsentrer oss om det som gjør flytt.
+* Noe som holder på brettet, noe som beregner et flytt
+* Vi konsentrer oss om det som gjør flytt
 
 ![sjakk-og-verden](https://raw.githubusercontent.com/wiki/cheslie-team/cheslie-player/img/sjakk-og-verden.png)
 
 ### Hvordan gjøre et godt trekk
-  * Hvordan representere et sjakkspill som et beslutningstre.
-  * Vi regner ut på forhånd! Skalerer ikke, men funker som sluttspilldatabase.
-  * Tilsvarende finnes for åpningsdatabaser, men det er ikke med her.
-  * Man får da et stort tre, hvor man ikke kan se på hele treet av gangen, men må generere opp nuen muligheter ut i fra der man er nå.
+  * Hvordan representere et sjakkspill som et beslutningstre
+  * Vi regner ut på forhånd! Skalerer ikke, men funker som sluttspilldatabase
+  * Man kan ikke se på hele treet på en gang
 
 ![beslutningstre-endgame](https://raw.githubusercontent.com/wiki/cheslie-team/cheslie-player/img/beslutningstre-endgame.png)
 
-Heuristikk hele veien hjem (10 min)
------------------------------------
+Heuristikk hele veien hjem
+--------------------------
 ### MinMax
 * Gå gjennom hvordan MinMax fungerer for et eksempel hvor man kan se på alle muligheter.
 * Nevn at det finnes en smart optimalisering som heter Alfa-Beta pruning.
