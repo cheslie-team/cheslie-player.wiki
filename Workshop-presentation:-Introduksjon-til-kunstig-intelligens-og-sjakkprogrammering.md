@@ -41,7 +41,7 @@ Runner.run(ai, 220);
 
 ![beslutningstre-endgame](https://raw.githubusercontent.com/wiki/cheslie-team/cheslie-player/img/beslutningstre-endgame.png)
 
-```
+```javascript
 var ai = {};
 
 ai.name = 'cheslie-endgame';
@@ -68,6 +68,10 @@ Heuristikk hele veien hjem
 * Hva gjør vi hvis man ikke kan finne alle løsninger? Bruk Heuristikk!
 
 ![beslutningstre-minmax](https://raw.githubusercontent.com/wiki/cheslie-team/cheslie-player/img/beslutningstre-minmax.png)
+
+```javascript
+```
+[Minmax eksempel]()
 
 ### Iterative deepening
 * Hva om det er for dyrt å kjøre MinMax på alle "barn"?
