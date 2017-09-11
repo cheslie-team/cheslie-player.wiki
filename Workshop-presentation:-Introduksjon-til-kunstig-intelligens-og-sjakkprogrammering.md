@@ -18,10 +18,6 @@ En sjakkcomputers anatomi
 ![sjakk-og-verden](https://raw.githubusercontent.com/wiki/cheslie-team/cheslie-player/img/sjakk-og-verden.png)
 
 ```javascript
-var ai = {};
-
-ai.name = 'cheslie-move';
-
 ai.move = function (board) {
   var chess = new Chess(board),
   	moves = chess.moves(),
@@ -29,8 +25,6 @@ ai.move = function (board) {
 
   return move;
 };
-
-Runner.run(ai, 220);
 ```
 [Gjør et trekk](https://jsfiddle.net/s4df5bpy/1/)
 
@@ -42,10 +36,6 @@ Runner.run(ai, 220);
 ![beslutningstre-endgame](https://raw.githubusercontent.com/wiki/cheslie-team/cheslie-player/img/beslutningstre-endgame.png)
 
 ```javascript
-var ai = {};
-
-ai.name = 'cheslie-endgame';
-
 ai.move = function (board) {
   var chess = new Chess(board);
   
@@ -55,8 +45,6 @@ ai.move = function (board) {
   	return SamplePlayers.RndJesus.move(board);
   }
 };
-
-Runner.run(ai, 220);
 ```
 [Bruk endgame](https://jsfiddle.net/h39eg7wx/5/)
 
@@ -70,14 +58,37 @@ Heuristikk hele veien hjem
 ![beslutningstre-minmax](https://raw.githubusercontent.com/wiki/cheslie-team/cheslie-player/img/beslutningstre-minmax.png)
 
 ```javascript
+ai.move = function (board) {
+  var depth = 2,
+  	score = function (chess) { // chess is a chess.js instance
+      var playingAsColor = chess.turn(); // Is your player playing as white or black?
+      return chess.numberOfPieces(playingAsColor); // Return a number between Number.NEGATIVE_INFINITY and Number.POSITIVE_INFINITY
+    };
+
+    return Modules.minmax(board, depth, score);
+};
 ```
-[Minmax eksempel]()
+[Minmax eksempel](https://jsfiddle.net/mw7b2c4z/1/)
 
 ### Iterative deepening
 * Hva om det er for dyrt å kjøre MinMax på alle "barn"?
 * Evaluere og velge ut noen barn som man regner videre på.
 
 ![beslutningstre-iterative-deepening](https://raw.githubusercontent.com/wiki/cheslie-team/cheslie-player/img/beslutningstre-iterative-deepening.png)
+
+```javascript
+ai.move = function (board) {
+  var depth = 3,
+    score = function (chess) {
+      var playingAsColor = chess.turn();
+      return chess.numberOfPieces(playingAsColor);
+    },
+    span = 3; // How many promising moves will we examine?
+
+    return Modules.deepening(board, depth, score, span);
+};
+```
+[Iterative deepening eksempel](https://jsfiddle.net/vo5sc0r6/5/)
 
 Kort om Konkurransen
 --------------------
