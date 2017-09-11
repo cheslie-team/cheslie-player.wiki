@@ -60,9 +60,9 @@ Heuristikk hele veien hjem
 ```javascript
 ai.move = function (board) {
     var depth = 2,
-        score = function (chess) { // chess is a chess.js instance
-            var playingAsColor = chess.turn(); // Is your player playing as white or black?
-            return chess.numberOfPieces(playingAsColor); // Return a number between Number.NEGATIVE_INFINITY and Number.POSITIVE_INFINITY
+        score = function (chess) {
+            var playingAsColor = chess.turn();
+            return chess.numberOfPieces(playingAsColor);
         };
 
     return Modules.minmax(board, depth, score);
@@ -83,7 +83,7 @@ ai.move = function (board) {
           var playingAsColor = chess.turn();
           return chess.numberOfPieces(playingAsColor);
       },
-      span = 3; // How many promising moves will we examine?
+      span = 3;
 
       return Modules.deepening(board, depth, score, span);
 };
@@ -95,4 +95,3 @@ Kort om Konkurransen
 * Uformell turnering om heder og ære.
 * Deadline er ca. 15-20 min før workshopen slutter (12:55-13:00)
 * Her er [reglene](https://github.com/cheslie-team/cheslie-player/wiki/Informal-tournament)
-
