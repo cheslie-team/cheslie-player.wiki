@@ -1,3 +1,5 @@
+_Introduksjon til kunstig intelligens og sjakkprogrammering_
+
 Hvem er vi og agenda
 --------------------
 ### Hvem er Teodor og Simen?
@@ -78,17 +80,17 @@ ai.move = function (board) {
 
 ```javascript
 ai.move = function (board) {
-    var depth = 3,
+    var depth = 2,
       score = function (chess) {
           var playingAsColor = chess.turn();
           return chess.numberOfPieces(playingAsColor);
       },
-      span = 3;
+      span = 1;
 
       return Modules.deepening(board, depth, score, span);
 };
 ```
-[Iterative deepening eksempel](https://jsfiddle.net/vo5sc0r6/5/)
+[Iterative deepening eksempel](https://jsfiddle.net/vo5sc0r6/6/)
 
 Kort om Konkurransen
 --------------------

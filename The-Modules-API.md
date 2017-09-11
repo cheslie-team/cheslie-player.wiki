@@ -13,7 +13,7 @@ Find the best move by using the [minmax](https://en.wikipedia.org/wiki/Minimax) 
 Modules.minmax(board, depth, score);
 
 // node
-var minmax = require('../modules/minmax.js');
+var minmax = require('./modules/minmax.js');
 minmax.move(board, depth, score);
 ```
 
@@ -31,7 +31,7 @@ Find the best move by using a minmax inspired iterative deepening algorithm.
 Modules.deepening(board, depth, score, span);
 
 // node
-var deepening = require('../modules/decender.js');
+var deepening = require('./modules/decender.js');
 deepening.move(board, depth, score, span);
 ```
 
@@ -46,6 +46,6 @@ Find the best move by performing a lookup in a endgame tablebase containing the 
 Modules.endgame(board);
 
 // node
-var endgame = require('../modules/endgame.js');
+var endgame = require('./modules/endgame.js');
 endgame.move(board);
 ```

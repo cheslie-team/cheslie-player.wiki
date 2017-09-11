@@ -4,9 +4,9 @@ Rules of the tournament
 -----------------------
 1) Games will be played in a cup format. Who's starting with black of white pieces will be drawn. Although not the fairest in a chess tournament context, it's a lot quicker, and a bit more accessible and exiting than a round-robin style tournament.
 
-2) Games have an upper limit of 50 moves before a winner is decided.
+2) Games have an upper limit of 100 moves before a winner is decided.
 
-3) If there is no winner after 50 moves or the result is a draw, the winner is decided based on materiel count based on [chess piece relative value](https://en.wikipedia.org/wiki/Chess_piece_relative_value).
+3) If there is no winner after 100 moves or the result is a draw, the winner is decided based on materiel count based on [chess piece relative value](https://en.wikipedia.org/wiki/Chess_piece_relative_value).
 
 4) Draws through repetition is not counted, and play will continue to checkmate or the limit of 50 moves.
 
