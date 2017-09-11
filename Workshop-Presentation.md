@@ -1,3 +1,5 @@
+_Introduksjon til kunstig intelligens og sjakkprogrammering_
+
 Hvem er vi og agenda
 --------------------
 ### Hvem er Teodor og Simen?
