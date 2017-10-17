@@ -113,6 +113,8 @@ Run the code with `npm start`, and you should se your new AI play a game against
 
 Also try out the command `npm test`. This will run some very simple tests checking that your AI makes legal chess moves. It's not as thorough as playing a full game against another AI, but it's a lot quicker for simple testing.
 
+If you're running locally, you can try out the command `npm run dev-browser` to get a visualization of your AI playing a game in the browser.
+
 Where to go from here
 ---------------------
 You can head over to [How to use the sample players](https://github.com/cheslie-team/cheslie-player/wiki/How-to-use-the-sample-players) and start enhancing your AI with functionality from the sample players.
