@@ -11,7 +11,7 @@ __.pieces([optional: color])__
 
 Get all pieces on the current board. Accepts an optional color-argument, that can be used to get just the white (`'w'`) or black (`'b'`) pieces.
 
-__.number_of_pieces([optional: color])__
+__.numberOfPieces([optional: color])__
 
 Get the number of pieces on the board. As for `.pieces()` an optional color argument is accepted.
 
@@ -24,7 +24,7 @@ __.moves_information()__
 Get all available moves and information of what kind of move this is. Internally `.moves_information()` uses `.moves({ verbose: true })`, so se the chess.js documentation for more information as well.
 
 ```
-.moves_information()
+.movesInformation()
 chess.moves({ verbose: true });
 // -> [{ color: 'w', from: 'a2', to: 'a3',
 //       flags: 'n', piece: 'p', san 'a3'
