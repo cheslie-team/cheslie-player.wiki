@@ -19,9 +19,9 @@ Get the number of pieces on the board. As for `.pieces()` an optional color argu
 `/modules/chess-extended.js` contains all the extensions.
 
 
-__.moves_information()__
+__.movesInformation()__
 
-Get all available moves and information of what kind of move this is. Internally `.moves_information()` uses `.moves({ verbose: true })`, so se the chess.js documentation for more information as well.
+Get all available moves and information of what kind of move this is. Internally `.movesInformation()` uses `.moves({ verbose: true })`, so se the chess.js documentation for more information as well.
 
 ```
 .movesInformation()
