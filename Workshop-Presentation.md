@@ -95,5 +95,5 @@ ai.move = function (board) {
 Kort om Konkurransen
 --------------------
 * Uformell turnering om heder og ære.
-* Deadline er ca. 15-20 min før workshopen slutter (12:55-13:00)
+* Deadline er ca. 15-20 min før workshopen slutter.
 * Her er [reglene](https://github.com/cheslie-team/cheslie-player/wiki/Informal-tournament)
