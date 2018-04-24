@@ -2,7 +2,7 @@ _Introduction to Artificial Intelligence and Chess programming_
 
 Who we are and agenda
 ---------------------
-### Who is Teodor and Simen?
+### Who are Teodor and Simen?
 * Teodor
 * Simen
 
