@@ -31,9 +31,9 @@ ai.move = function (board) {
 [Make a move](https://jsfiddle.net/s4df5bpy/1/)
 
 ### How to make a good move
-  * Representing the chess game as a decision-tree
-  * We cannot calculate all moves in advance! It's just too many moves (but works for an endgame database)
-  * You cannot view the entire decision-tree at once.
+* Representing the chess game as a decision-tree
+* We cannot calculate all moves in advance! It's just too many moves (but works for an endgame database)
+* You cannot view the entire decision-tree at once.
 
 ![Decision tree-game end](https://raw.githubusercontent.com/wiki/cheslie-team/cheslie-player/img/beslutningstre-endgame.png)
 
