@@ -17,7 +17,7 @@ An chess computer anatomy
 * Something keeping track of the board state and something that can make good chess moves.
 * We're going to concentrate on the part that makes the moves
 
-[Chess-and-world](https://raw.githubusercontent.com/wiki/cheslie-team/cheslie-player/img/sjakk-og-verden.png)
+![Chess-and-world](https://raw.githubusercontent.com/wiki/cheslie-team/cheslie-player/img/sjakk-og-verden.png)
 
 ```Javascript
 ai.move = function (board) {
@@ -35,7 +35,7 @@ ai.move = function (board) {
   * We cannot calculate all moves in advance! It's just too many moves (but works for an endgame database)
   * You cannot view the entire decision-tree at once.
 
-[Decision tree-game end](https://raw.githubusercontent.com/wiki/cheslie-team/cheslie-player/img/beslutningstre-endgame.png)
+![Decision tree-game end](https://raw.githubusercontent.com/wiki/cheslie-team/cheslie-player/img/beslutningstre-endgame.png)
 
 ```Javascript
 ai.move = function (board) {
@@ -57,7 +57,7 @@ Heuristics all the way down
 * There is a smart optimization called Alfa-Beta pruning (won't go into the details).
 * What do we do if you cannot find all solutions? Use Heuristics!
 
-[Decision-tree minmax](https://raw.githubusercontent.com/wiki/cheslie-team/cheslie-player/img/beslutningstre-minmax.png)
+![Decision-tree minmax](https://raw.githubusercontent.com/wiki/cheslie-team/cheslie-player/img/beslutningstre-minmax.png)
 
 ```Javascript
 ai.move = function (board) {
@@ -76,7 +76,7 @@ ai.move = function (board) {
 * What if it's too expensive to run MinMax on all child nodes?
 * Evaluate and traverse some sub-trees that looks promising.
 
-[Decision tree-iterative-deepening] (https://raw.githubusercontent.com/wiki/cheslie-team/cheslie-player/img/beslutningstre-iterative-deepening.png)
+![Decision tree-iterative-deepening](https://raw.githubusercontent.com/wiki/cheslie-team/cheslie-player/img/beslutningstre-iterative-deepening.png)
 
 ```Javascript
 ai.move = function (board) {
