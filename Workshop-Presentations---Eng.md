@@ -17,9 +17,9 @@ An chess computer anatomy
 * Something keeping track of the board state and something that can make good chess moves.
 * We're going to concentrate on the part that makes the moves
 
-[Chess-and-world] (https://raw.githubusercontent.com/wiki/cheslie-team/cheslie-player/img/sjakk-og-verden.png)
+[Chess-and-world](https://raw.githubusercontent.com/wiki/cheslie-team/cheslie-player/img/sjakk-og-verden.png)
 
-`` `Javascript
+```Javascript
 ai.move = function (board) {
   was chess = new chess (board)
       moves = chess.moves (),
@@ -27,17 +27,17 @@ ai.move = function (board) {
 
   return move;
 };
-`` `
-[Make a move] (https://jsfiddle.net/s4df5bpy/1/)
+```
+[Make a move](https://jsfiddle.net/s4df5bpy/1/)
 
 ### How to make a good move
   * Representing the chess game as a decision-tree
   * We cannot calculate all moves in advance! It's just too many moves (but works for an endgame database)
   * You cannot view the entire decision-tree at once.
 
-[Decision tree-game end] (https://raw.githubusercontent.com/wiki/cheslie-team/cheslie-player/img/beslutningstre-endgame.png)
+[Decision tree-game end](https://raw.githubusercontent.com/wiki/cheslie-team/cheslie-player/img/beslutningstre-endgame.png)
 
-`` `Javascript
+```Javascript
 ai.move = function (board) {
     var chess = new chess (board);
 
@@ -47,8 +47,8 @@ ai.move = function (board) {
         return SamplePlayers.RndJesus.move (board);
     }
 };
-`` `
-[Use endgame] (https://jsfiddle.net/h39eg7wx/5/)
+```
+[Use endgame](https://jsfiddle.net/h39eg7wx/5/)
 
 Heuristics all the way down
 ---------------------------
@@ -57,9 +57,9 @@ Heuristics all the way down
 * There is a smart optimization called Alfa-Beta pruning (won't go into the details).
 * What do we do if you cannot find all solutions? Use Heuristics!
 
-[Decision-tree minmax] (https://raw.githubusercontent.com/wiki/cheslie-team/cheslie-player/img/beslutningstre-minmax.png)
+[Decision-tree minmax](https://raw.githubusercontent.com/wiki/cheslie-team/cheslie-player/img/beslutningstre-minmax.png)
 
-`` `Javascript
+```Javascript
 ai.move = function (board) {
     var depth = 2,
         score = function (chess) {
@@ -69,7 +69,7 @@ ai.move = function (board) {
 
     return modules.minmax (board, depth, score);
 };
-`` `
+```
 [Minmax example] (https://jsfiddle.net/mw7b2c4z/1/)
 
 ### Iterative deepening
@@ -78,7 +78,7 @@ ai.move = function (board) {
 
 [Decision tree-iterative-deepening] (https://raw.githubusercontent.com/wiki/cheslie-team/cheslie-player/img/beslutningstre-iterative-deepening.png)
 
-`` `Javascript
+```Javascript
 ai.move = function (board) {
     var depth = 2,
       score = function (chess) {
@@ -89,8 +89,8 @@ ai.move = function (board) {
 
       return modules (board, depth, score, team);
 };
-`` `
-[Iterative deepening example] (https://jsfiddle.net/vo5sc0r6/6/)
+```
+[Iterative deepening example](https://jsfiddle.net/vo5sc0r6/6/)
 
 A quick note about the competition
 ----------------------------------
