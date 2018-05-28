@@ -1,6 +1,6 @@
 ### Welcome to the cheslie-player wiki!
 
-The cheslie-player wiki is the companion wiki to the workshop [Lag din egen sjakkcomputer og revolusjoner verden!](https://2017.javazone.no/program/c2420bfe5e6e41c4b77509e7d08e6a46)
+The cheslie-player wiki is the companion wiki to the workshop [Make your own chess engine and change the world!](https://www.jbcnconf.com/2018/infoSpeaker.html?ref=6216c13c3648212feee1ca1e6936e24361b014f8) / [Lag din egen sjakkcomputer og revolusjoner verden!](https://2017.javazone.no/program/c2420bfe5e6e41c4b77509e7d08e6a46)
 
 ![Black King](https://cheslie-fiddle.azurewebsites.net/chessboardjs-0.3.0/img/chesspieces/wikipedia/bK.png)
 
