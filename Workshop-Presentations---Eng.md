@@ -11,8 +11,8 @@ Who we are and agenda
 * About 1.5 hours of programming and questions
 * Quick informal tournament
 
-An chess computer anatomy
--------------------------
+The anatomy of a chess engine
+-----------------------------
 ### What parts does a typical chess engine consist of?
 * Something keeping track of the board state and something that can make good chess moves.
 * We're going to concentrate on the part that makes the moves
