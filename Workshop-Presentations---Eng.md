@@ -100,4 +100,4 @@ A quick note about the competition
 ----------------------------------
 * Informal tournament. Winner receives glory and honor.
 * Deadline is approx. 15-20 min before the workshop ends.
-* Here are [rules] (https://github.com/cheslie-team/cheslie-player/wiki/Informal-tournament)
+* Here's [the rules](https://github.com/cheslie-team/cheslie-player/wiki/Informal-tournament)
