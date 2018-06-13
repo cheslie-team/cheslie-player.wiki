@@ -8,7 +8,7 @@ Who we are and agenda
 
 ### Agenda
 * Short presentation: Introduction to artificial intelligence and chess programming
-* About 1.5 hours of programming and questions
+* About 1h 15m of programming and questions
 * Quick informal tournament
 
 The anatomy of a chess engine
@@ -66,7 +66,7 @@ Heuristics all the way down
 ai.move = function (board) {
     var depth = 2,
         score = function (chess) {
-            was playingAsColor = chess.turn();
+            var playingAsColor = chess.turn();
             return chess.numberOfPieces(playingAsColor);
         };
 
