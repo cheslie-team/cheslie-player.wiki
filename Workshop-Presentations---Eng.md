@@ -73,7 +73,7 @@ ai.move = function (board) {
     return modules.minmax(board, depth, score);
 };
 ```
-[Minmax example] (https://jsfiddle.net/mw7b2c4z/1/)
+[Minmax example](https://jsfiddle.net/mw7b2c4z/1/)
 
 ### Iterative deepening
 * What if it's too expensive to run MinMax on all child nodes?
