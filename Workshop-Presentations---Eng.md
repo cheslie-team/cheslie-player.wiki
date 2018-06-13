@@ -20,10 +20,11 @@ An chess computer anatomy
 ![Chess-and-world](https://raw.githubusercontent.com/wiki/cheslie-team/cheslie-player/img/sjakk-og-verden.png)
 
 ```Javascript
+// SamplePlayers.RndJesus
 ai.move = function (board) {
-  was chess = new chess (board)
-      moves = chess.moves (),
-      move = moves [math.floor (math.random () * moves.length)];
+  var chess = new chess(board)
+      moves = chess.moves(),
+      move = moves[math.floor (math.random() * moves.length)];
 
   return move;
 };
@@ -38,13 +39,14 @@ ai.move = function (board) {
 ![Decision tree-game end](https://raw.githubusercontent.com/wiki/cheslie-team/cheslie-player/img/beslutningstre-endgame.png)
 
 ```Javascript
+// SamplePlayers.Endgamer
 ai.move = function (board) {
-    var chess = new chess (board);
+    var chess = new chess(board);
 
-    if (chess.numberOfPieces () <= 5) {
-        return Modules.endgame (board);
+    if (chess.numberOfPieces() <= 5) {
+        return Modules.endgame(board);
     } else {
-        return SamplePlayers.RndJesus.move (board);
+        return SamplePlayers.RndJesus.move(board);
     }
 };
 ```
@@ -60,14 +62,15 @@ Heuristics all the way down
 ![Decision-tree minmax](https://raw.githubusercontent.com/wiki/cheslie-team/cheslie-player/img/beslutningstre-minmax.png)
 
 ```Javascript
+// SamplePlayers.Minmaxer
 ai.move = function (board) {
     var depth = 2,
         score = function (chess) {
-            was playingAsColor = chess.turn ();
-            return chess.numberOfPieces (playingAsColor);
+            was playingAsColor = chess.turn();
+            return chess.numberOfPieces(playingAsColor);
         };
 
-    return modules.minmax (board, depth, score);
+    return modules.minmax(board, depth, score);
 };
 ```
 [Minmax example] (https://jsfiddle.net/mw7b2c4z/1/)
@@ -79,15 +82,16 @@ ai.move = function (board) {
 ![Decision tree-iterative-deepening](https://raw.githubusercontent.com/wiki/cheslie-team/cheslie-player/img/beslutningstre-iterative-deepening.png)
 
 ```Javascript
+// SamplePlayers.Decender
 ai.move = function (board) {
     var depth = 2,
       score = function (chess) {
-          was playingAsColor = chess.turn ();
-          return chess.numberOfPieces (playingAsColor);
+          var playingAsColor = chess.turn();
+          return chess.numberOfPieces(playingAsColor);
       },
       span = 1;
 
-      return modules (board, depth, score, team);
+      return modules.deepening(board, depth, score, span);
 };
 ```
 [Iterative deepening example](https://jsfiddle.net/vo5sc0r6/6/)
