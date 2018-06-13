@@ -37,7 +37,7 @@ var Chess = require('./modules/chess-extended.js').Chess,
 exports.name = 'rnd-jesus';
 
 exports.move = function (board) {
-    return RndJesus.(board);
+    return RndJesus.move(board);
     // SamplePlayers.RndJesus.move(board);
 };
 ```
