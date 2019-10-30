@@ -3,13 +3,15 @@ _Introduksjon til kunstig intelligens og sjakkprogrammering_
 Hvem er vi og agenda
 --------------------
 ### Hvem er Teodor og Simen?
-* Teodor
-* Simen
+* Det har dere allerede hørt om.
 
 ### Agenda
 * Kort presentasjon: Introduksjon til kunstig intelligens og sjakkprogrammering
-* Ca. 1.5 timer med programmering og spørsmål
-* Uformell turnering og kåring av vinner
+* Litt programmering
+* Pizza kommer om 1 time (17:15)
+* Mer programmering!
+* Uformell turnering og kåring av vinner (19:15)
+* Ferdig! (19:45-ish)
 
 En sjakkcomputers anatomi
 -------------------------
